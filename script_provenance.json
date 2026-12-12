@@ -1,0 +1,65 @@
+{
+  "diagnostics/assemble_three_way_preview.py": {
+    "original_project_path": "output/assemble_three_way_preview.py",
+    "copied_without_modification": true,
+    "sha256": "cf941dbf2ac9b3c246cc2fbfd6655d95b9fa693531f389cc8abae29a8f68bd49"
+  },
+  "diagnostics/build_carla_empty_junction85_copy.py": {
+    "original_project_path": "output/build_carla_empty_junction85_copy.py",
+    "copied_without_modification": true,
+    "sha256": "a343c973807b1f15282fa8786218baae536e96818f74b614bde5d7c8f266b52e"
+  },
+  "diagnostics/diagnose_carla_map.py": {
+    "original_project_path": "output/diagnose_carla_map.py",
+    "copied_without_modification": true,
+    "sha256": "d5f170b7fc25ae9ee9d4f4d308a2425133346886dab9a97ef3e56d16a48ad59e"
+  },
+  "diagnostics/inspect_nurec_alignment.py": {
+    "original_project_path": "output/inspect_nurec_alignment.py",
+    "copied_without_modification": true,
+    "sha256": "2839cae0ad5b4cf9ff921c5d2e6413e48ca78c735670878f0b4d744b64cd66d0"
+  },
+  "diagnostics/prepare_pinhole_preview.py": {
+    "original_project_path": "output/prepare_pinhole_preview.py",
+    "copied_without_modification": true,
+    "sha256": "5ec34534d7545b7f91e2a0ac7f64f8bcd149ab5ddedeeab54cb57a3b4f96c6c5"
+  },
+  "diagnostics/three_way_camera_plan.py": {
+    "original_project_path": "output/three_way_camera_plan.py",
+    "copied_without_modification": true,
+    "sha256": "41481df72a478912012a9d4a380f843ef8bf6d382f2631904c2f51ffcdda0694"
+  },
+  "perception/analyze_nurec_pilot.py": {
+    "original_project_path": "output/analyze_nurec_pilot.py",
+    "copied_without_modification": true,
+    "sha256": "9105c4f3e3c5068ce13c27e5932f029a857ca64977dfcbf6ffff5bc2e02ee1ee"
+  },
+  "perception/compare_clip_results.py": {
+    "original_project_path": "output/rainy_perception/compare_clip_results.py",
+    "copied_without_modification": false,
+    "sha256": "cc37a04ae90723f5a3344ef98cea9934afad6b9e42af54d08fcfc8408e3e7000",
+    "packaging_adaptation": "Normalize explicit zero class counts before Counter equality for Python 3.9 compatibility."
+  },
+  "perception/compare_nurec_detection.py": {
+    "original_project_path": "output/compare_nurec_detection.py",
+    "copied_without_modification": true,
+    "sha256": "05e708b85b1233ddb51c20c74cad94e4c7f2b20f46daa4ff6d0d9f9f36001de2"
+  },
+  "perception/detection_sensitivity.py": {
+    "original_project_path": "output/ieee_course_report_expanded/analysis/detection_sensitivity.py",
+    "copied_without_modification": false,
+    "sha256": "c7b1d9dc33a8fd9083da87e96ebf5691e6c5031e18b9eb252fcaa0e5514bfe55",
+    "packaging_adaptation": "Resolve compare_clip_results.py as a sibling file."
+  },
+  "perception/matched_box_diagnostics.py": {
+    "original_project_path": "output/ieee_course_report_expanded/analysis/matched_box_diagnostics.py",
+    "copied_without_modification": false,
+    "sha256": "990c3f10a5c68b5a4548e7ed18600355bf8e0aeb27906820c87c7035af44b704",
+    "packaging_adaptation": "Use explicit equal-length validation instead of Python 3.10 zip strict keyword."
+  },
+  "perception/plot_detection_agreement.py": {
+    "original_project_path": "output/rainy_perception/plot_detection_agreement.py",
+    "copied_without_modification": true,
+    "sha256": "86bf2559e58bce12739893cd4e1a0cdc8532685c794214b080770dc7140c8d1e"
+  }
+}

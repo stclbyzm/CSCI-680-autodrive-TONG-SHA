@@ -1,0 +1,11 @@
+# Install within an environment already compatible with InstantNuRec/NCore.
+# PyTorch, torchvision, the NCore SDK and CARLA are installed separately.
+# These are dependency names, not a pinned reproduction lockfile.
+numpy
+Pillow
+scipy
+scikit-image
+lpips
+tqdm
+universal_pathlib
+reportlab

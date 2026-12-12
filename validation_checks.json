@@ -1,0 +1,94 @@
+[
+  {
+    "file": "diagnostics/assemble_three_way_preview.py",
+    "syntax": "passed",
+    "help_exit_code": 0,
+    "help_error": ""
+  },
+  {
+    "file": "diagnostics/build_carla_empty_junction85_copy.py",
+    "syntax": "passed",
+    "help_exit_code": 0,
+    "help_error": ""
+  },
+  {
+    "file": "diagnostics/diagnose_carla_map.py",
+    "syntax": "passed",
+    "help_exit_code": 0,
+    "help_error": ""
+  },
+  {
+    "file": "diagnostics/inspect_nurec_alignment.py",
+    "syntax": "passed",
+    "help_exit_code": 0,
+    "help_error": ""
+  },
+  {
+    "file": "diagnostics/prepare_pinhole_preview.py",
+    "syntax": "passed",
+    "help_exit_code": 0,
+    "help_error": ""
+  },
+  {
+    "file": "diagnostics/three_way_camera_plan.py",
+    "syntax": "passed",
+    "help_exit_code": 0,
+    "help_error": ""
+  },
+  {
+    "file": "perception/analyze_nurec_pilot.py",
+    "syntax": "passed",
+    "help_exit_code": 0,
+    "help_error": ""
+  },
+  {
+    "file": "perception/compare_clip_results.py",
+    "syntax": "passed",
+    "help_exit_code": 0,
+    "help_error": ""
+  },
+  {
+    "file": "perception/compare_nurec_detection.py",
+    "syntax": "passed",
+    "help_exit_code": 0,
+    "help_error": ""
+  },
+  {
+    "file": "perception/detection_sensitivity.py",
+    "syntax": "passed",
+    "help_exit_code": 0,
+    "help_error": ""
+  },
+  {
+    "file": "perception/matched_box_diagnostics.py",
+    "syntax": "passed",
+    "help_exit_code": 0,
+    "help_error": ""
+  },
+  {
+    "file": "perception/plot_detection_agreement.py",
+    "syntax": "passed",
+    "help_exit_code": 1,
+    "help_error": "Traceback (most recent call last):\n  File \"perception/plot_detection_agreement.py\", line 7, in <module>\n    from reportlab.lib.colors import HexColor, white\nModuleNotFoundError: No module named 'reportlab'"
+  },
+  {
+    "file": "diagnostics/run_three_way_preview.sh",
+    "bash_syntax_exit_code": 0,
+    "error": ""
+  },
+  {
+    "file": "perception/run_perception_clip.sh",
+    "bash_syntax_exit_code": 0,
+    "error": ""
+  },
+  {
+    "check": "sensitivity_reanalysis_both_saved_clips",
+    "status": "passed",
+    "original_sensitivity_json_equal": true
+  },
+  {
+    "check": "matched_box_reanalysis_both_saved_clips",
+    "status": "passed",
+    "report_statistics_equal_after_key_mapping": true
+  }
+]

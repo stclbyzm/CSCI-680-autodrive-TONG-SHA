@@ -1,0 +1,21 @@
+{
+  "README.md": "bc51a9544f9dec1aa17b000b5e1a3d7999b2fb4a608ef80714526f931aa81f46",
+  "VALIDATION.md": "23f2ee6319292a52a88e53cba0206208de8510d1fb82218f811f51b8060765f8",
+  "diagnostics/assemble_three_way_preview.py": "cf941dbf2ac9b3c246cc2fbfd6655d95b9fa693531f389cc8abae29a8f68bd49",
+  "diagnostics/build_carla_empty_junction85_copy.py": "a343c973807b1f15282fa8786218baae536e96818f74b614bde5d7c8f266b52e",
+  "diagnostics/diagnose_carla_map.py": "d5f170b7fc25ae9ee9d4f4d308a2425133346886dab9a97ef3e56d16a48ad59e",
+  "diagnostics/inspect_nurec_alignment.py": "2839cae0ad5b4cf9ff921c5d2e6413e48ca78c735670878f0b4d744b64cd66d0",
+  "diagnostics/prepare_pinhole_preview.py": "5ec34534d7545b7f91e2a0ac7f64f8bcd149ab5ddedeeab54cb57a3b4f96c6c5",
+  "diagnostics/run_three_way_preview.sh": "f7d09956ef655cef5a33a9feb43aaba6f61b8eec31d15b5884f384311bdab9ab",
+  "diagnostics/three_way_camera_plan.py": "41481df72a478912012a9d4a380f843ef8bf6d382f2631904c2f51ffcdda0694",
+  "perception/analyze_nurec_pilot.py": "9105c4f3e3c5068ce13c27e5932f029a857ca64977dfcbf6ffff5bc2e02ee1ee",
+  "perception/compare_clip_results.py": "cc37a04ae90723f5a3344ef98cea9934afad6b9e42af54d08fcfc8408e3e7000",
+  "perception/compare_nurec_detection.py": "05e708b85b1233ddb51c20c74cad94e4c7f2b20f46daa4ff6d0d9f9f36001de2",
+  "perception/detection_sensitivity.py": "c7b1d9dc33a8fd9083da87e96ebf5691e6c5031e18b9eb252fcaa0e5514bfe55",
+  "perception/matched_box_diagnostics.py": "990c3f10a5c68b5a4548e7ed18600355bf8e0aeb27906820c87c7035af44b704",
+  "perception/plot_detection_agreement.py": "86bf2559e58bce12739893cd4e1a0cdc8532685c794214b080770dc7140c8d1e",
+  "perception/run_perception_clip.sh": "342f01ed922795f73656aaa762c30e2d59a09af7d50a0796971b00ebb1db86be",
+  "requirements-analysis.txt": "62c9370edd39db9a1249bf5d701fbc378126265c4babcc8c974c404d461dcc3c",
+  "script_provenance.json": "51981e96f92e45d4b586514a088162ae4876451a246eb31abadd5d2d96fd6735",
+  "validation_checks.json": "a15adba7e27654f396515e1ee1f812db51427257ed3f79836268c93cf59f6328"
+}
